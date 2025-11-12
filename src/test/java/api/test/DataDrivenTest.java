@@ -24,6 +24,7 @@ public class DataDrivenTest {
 		Response response = UserEndPoints.createUser(userPayload);
 		Assert.assertEquals(response.getStatusCode(), 200);
 	}
+	//checking compile bot check
 	
 	@Test(priority=2,dataProvider="UserNames",dataProviderClass=DataProviders.class)
 	public void testDeleteUserByName(String userName) {
